@@ -10,6 +10,9 @@
 ### Towny
 * What is Towny?
 * How do I start?
-* Videos
+* Tutorial Videos
 
 ***
+### Contact
+* [Website Link](https://www.indefinitemc.net/)
+* [Discord Link](https://discord.gg/tPWqdJB) 
