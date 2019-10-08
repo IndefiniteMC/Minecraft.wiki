@@ -1,1 +1,1 @@
-Welcome to the Minecraft wiki!
+Indefinite[MC] is a Minecraft server project in development for which is led by Refriz, the owner and lead developer. The project is primarily based on survival with a major bending implementation, which is inspired and taken from the Avatar TV shows. Despite the bending implementation, there are lots of systems and ideas that make the project more unique. Indefinite also heavily uses the plugin Towny, to let players control their world. More game additions will be implemented later after release.
