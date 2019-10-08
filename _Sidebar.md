@@ -2,7 +2,7 @@
 * [Home](https://github.com/IndefiniteMC/Minecraft/wiki)
 ### Bending
 * [What is Bending?](https://github.com/IndefiniteMC/Minecraft/wiki/What-is-Bending%3F)
-* [Elements of Bending]()
+* [Elements of Bending](https://github.com/IndefiniteMC/Minecraft/wiki/Elements-of-Bending)
 * [Choosing an Element]()
 * [Bending Misc.]()
 
