@@ -16,3 +16,5 @@
 ### Contact
 * [Website Link](https://www.indefinitemc.net/)
 * [Discord Link](https://discord.gg/tPWqdJB) 
+
+***
