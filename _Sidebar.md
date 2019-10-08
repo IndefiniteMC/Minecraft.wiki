@@ -1,10 +1,10 @@
 # Indefinite Wiki
 * [Home](https://github.com/IndefiniteMC/Minecraft/wiki)
 ### Bending
-* What is Bending?
-* Elements of Bending
-* Choosing an Element
-* Bending Misc.
+* [What is Bending?](https://github.com/IndefiniteMC/Minecraft/wiki/What-is-Bending%3F)
+* [Elements of Bending]()
+* [Choosing an Element]()
+* [Bending Misc.]()
 
 ***
 ### Towny
